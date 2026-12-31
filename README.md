@@ -153,13 +153,12 @@ Feel free to try other expert models; stronger pretrained models may further imp
 If you find our model and code useful in your research, please kindly cite our paper :)
 
 ```bibtex
-@misc{ma2026medvtok,
-  title  = {MedVTok: A General-Purpose Medical Visual Tokenizer},
-  author = {Ma, Chenglong and Ji, Yuanfeng and Ning, Junzhi and Liu, Jiyao and Wei, Yujie and Rui, Shaohao and Zhang, Chaoyang and Li, Wenjie and Tang, Wenhao and Tang, Cheng and Li, Wei and Gao, Shujian and Zhang, Yujie and Chen, Ying and Li, Zilong and Ge, Zongyuan and Song, Diping and Ye, Jin and Hu, Ming and He, Junjun and Shan, Hongming},
-  year   = {2026},
-  eprint = {2610.35842},
-  archivePrefix = {arXiv},
-  url    = {https://arxiv.org/abs/2610.35842}
+@inproceedings{ma2026medvtok,
+title={Med{VT}ok: A General-Purpose Medical Visual Tokenizer},
+author={Chenglong Ma and Yuanfeng Ji and Junzhi Ning and Jiyao Liu and Yujie Wei and Shaohao Rui and Chaoyang Zhang and Wenjie Li and Wenhao Tang and Cheng Tang and Wei Li and Shujian Gao and Yujie Zhang and Ying Chen and Zilong Li and Zongyuan Ge and Diping Song and Jin Ye and Ming Hu and Junjun He and Hongming Shan},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=VGTDLvJS3w}
 }
 ```
 
